@@ -1,4 +1,24 @@
-Related links
+API Keys
 
-Grok -
+Grok - https://console.groq.com/home
+Langsmith - https://smith.langchain.com/
+
+
+Links
+
+Conda - https://docs.conda.io/projects/conda/en/stable/user-guide/install/macos.html
+Github - https://github.com/MaheshRangana/langraph-mini-agent/tree/main
+Studio UI: https://smith.langchain.com/studio/?baseUrl=http://127.0.0.1:2024
+
+
+Command 
+
+python --version - check your python version
+conda create -n env-name python=3.11 -y
+conda activate env-name
+
+conda install langgraph langchain
+
+pip install -U "langgraph-cli[inmem]" - install studio
+langgraph dev - run your code
 
